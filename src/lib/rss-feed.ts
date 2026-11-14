@@ -16,7 +16,7 @@ export type RSSBlogItem = {
 export async function fetchRSSFeed(): Promise<RSSBlogItem[]> {
   try {
     const feedUrl =
-      'https://www.simplifyingthemarket.com/en/feed?a=956758-ef2edda2f940e018328655620ea05f18'
+      'https://www.simplifyingthemarket.com/en/feed/'
 
     const controller = new AbortController()
     const timeoutId = setTimeout(() => controller.abort(), 10000) // 10 second timeout

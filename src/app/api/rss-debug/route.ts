@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server'
 export async function GET() {
   try {
     const feedUrl =
-      'https://www.simplifyingthemarket.com/en/feed?a=956758-ef2edda2f940e018328655620ea05f18'
+      'https://www.simplifyingthemarket.com/en/feed/'
 
     const controller = new AbortController()
     const timeoutId = setTimeout(() => controller.abort(), 10000)
