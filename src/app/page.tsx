@@ -1,6 +1,5 @@
 import ScrollUp from "@/components/Common/ScrollUp";
 import Testimonials from "@/components/Testimonials";
-import Blog from "@/components/Blog";
 import HeroSection from "@/components/Homepage/HeroSection";
 import ProblemSection from "@/components/Homepage/ProblemSection";
 import DifferentiatorSection from "@/components/Homepage/DifferentiatorSection";
@@ -72,9 +71,6 @@ export default function Home() {
       
       {/* 13. Final CTA */}
       <CTASection />
-      
-      {/* 14. Blog/News Feed */}
-      <Blog />
     </>
   );
 }

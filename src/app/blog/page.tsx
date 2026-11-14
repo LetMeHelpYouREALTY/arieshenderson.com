@@ -46,19 +46,14 @@ const Blog = async () => {
           ) : (
             <div className="text-center text-body-color dark:text-body-color-dark">
               <p className="text-lg mb-4">
-                Unable to load market insights at this time.
+                New local market updates are coming soon.
               </p>
               <p className="text-sm">
-                Please check back later or visit{" "}
-                <a
-                  href="https://www.simplifyingthemarket.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-primary hover:underline"
-                >
-                  Simplifying the Market
-                </a>{" "}
-                for the latest real estate news.
+                Have a question about buying in Henderson now?{" "}
+                <a href="/contact" className="text-primary hover:underline">
+                  Reach out here
+                </a>
+                .
               </p>
             </div>
           )}
