@@ -1,4 +1,5 @@
 import SingleBlog from "@/components/Blog/SingleBlog";
+import LocalMarketPost from "@/components/Blog/LocalMarketPost";
 import Breadcrumb from "@/components/Common/Breadcrumb";
 import { fetchRSSFeed } from "@/lib/rss-feed";
 import { generateMetadata as genMeta } from "@/components/SEO/MetaTags";
@@ -44,18 +45,7 @@ const Blog = async () => {
               </div>
             </>
           ) : (
-            <div className="text-center text-body-color dark:text-body-color-dark">
-              <p className="text-lg mb-4">
-                New local market updates are coming soon.
-              </p>
-              <p className="text-sm">
-                Have a question about buying in Henderson now?{" "}
-                <a href="/contact" className="text-primary hover:underline">
-                  Reach out here
-                </a>
-                .
-              </p>
-            </div>
+            <LocalMarketPost />
           )}
         </div>
       </section>
