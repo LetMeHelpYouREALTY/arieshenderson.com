@@ -187,6 +187,14 @@ const Footer = () => {
                 >
                   (702) 500-1955
                 </a>
+                <a
+                  href="https://calendly.com/drjanduffy/15min?utm_source=arieshenderson&utm_medium=website&utm_campaign=book-a-call"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mb-2 block text-sm text-primary hover:underline"
+                >
+                  Book a call →
+                </a>
               </div>
             </div>
           </div>

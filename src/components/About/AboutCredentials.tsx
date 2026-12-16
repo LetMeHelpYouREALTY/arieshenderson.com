@@ -78,6 +78,14 @@ const AboutCredentials = () => {
               >
                 Call (702) 500-1955
               </a>
+              <a
+                href="https://calendly.com/drjanduffy/15min?utm_source=arieshenderson&utm_medium=website&utm_campaign=book-a-call"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block rounded-xs border border-primary px-6 py-3 text-base font-semibold text-primary duration-300 ease-in-out hover:bg-primary/10"
+              >
+                Book a Call
+              </a>
             </div>
           </div>
         </div>
