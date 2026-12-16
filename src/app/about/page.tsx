@@ -37,10 +37,8 @@ const aboutPageSchema = {
     url: "https://www.arieshenderson.com/about",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 Del Webb Boulevard",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
       addressCountry: "US",
     },
     memberOf: {

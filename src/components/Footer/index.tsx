@@ -174,109 +174,19 @@ const Footer = () => {
             <div className="w-full px-4 md:w-1/2 lg:w-5/12 xl:w-4/12">
               <div className="mb-12 lg:mb-16">
                 <h2 className="mb-10 text-xl font-bold text-black dark:text-white">
-                  Our Offices
+                  Contact
                 </h2>
-                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-                  <div>
-                    <h3 className="mb-2 text-base font-semibold text-black dark:text-white">
-                      Centennial Hills
-                    </h3>
-                    <p className="mb-2 text-sm text-body-color dark:text-body-color-dark">
-                      9406 Del Webb Boulevard,
-                      <br />
-                      Las Vegas, NV 89134
-                    </p>
-                    <a
-                      href="tel:7025001955"
-                      className="mb-2 block text-sm text-primary hover:underline"
-                    >
-                      (702) 500-1955
-                    </a>
-                    <a
-                      href="https://maps.google.com/?q=9406+Del+Webb+Boulevard+Las+Vegas+NV+89134"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm text-primary hover:underline"
-                    >
-                      Get Directions →
-                    </a>
-                  </div>
-
-                  <div>
-                    <h3 className="mb-2 text-base font-semibold text-black dark:text-white">
-                      Henderson
-                    </h3>
-                    <p className="mb-2 text-sm text-body-color dark:text-body-color-dark">
-                      3185 St Rose Pkwy, Suite 101,
-                      <br />
-                      Henderson, NV 89052
-                    </p>
-                    <a
-                      href="tel:7025001955"
-                      className="mb-2 block text-sm text-primary hover:underline"
-                    >
-                      (702) 500-1955
-                    </a>
-                    <a
-                      href="https://maps.google.com/?q=3185+St+Rose+Pkwy+Suite+101+Henderson+NV+89052"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm text-primary hover:underline"
-                    >
-                      Get Directions →
-                    </a>
-                  </div>
-
-                  <div>
-                    <h3 className="mb-2 text-base font-semibold text-black dark:text-white">
-                      Sunset
-                    </h3>
-                    <p className="mb-2 text-sm text-body-color dark:text-body-color-dark">
-                      8850 W Sunset Rd UNIT 200,
-                      <br />
-                      Las Vegas, NV 89148
-                    </p>
-                    <a
-                      href="tel:7025001942"
-                      className="mb-2 block text-sm text-primary hover:underline"
-                    >
-                      (702) 500-1942
-                    </a>
-                    <a
-                      href="https://maps.google.com/?q=8850+W+Sunset+Rd+UNIT+200+Las+Vegas+NV+89148"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm text-primary hover:underline"
-                    >
-                      Get Directions →
-                    </a>
-                  </div>
-
-                  <div>
-                    <h3 className="mb-2 text-base font-semibold text-black dark:text-white">
-                      Summerlin
-                    </h3>
-                    <p className="mb-2 text-sm text-body-color dark:text-body-color-dark">
-                      1490 Center Crossing Rd,
-                      <br />
-                      Las Vegas, NV 89144
-                    </p>
-                    <a
-                      href="tel:7025001955"
-                      className="mb-2 block text-sm text-primary hover:underline"
-                    >
-                      (702) 500-1955
-                    </a>
-                    <a
-                      href="https://maps.google.com/?q=1490+Center+Crossing+Rd+Las+Vegas+NV+89144"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm text-primary hover:underline"
-                    >
-                      Get Directions →
-                    </a>
-                  </div>
-                </div>
+                <p className="mb-2 text-sm text-body-color dark:text-body-color-dark">
+                  Berkshire Hathaway HomeServices Nevada Properties
+                  <br />
+                  Nevada License S.0197614.LLC
+                </p>
+                <a
+                  href="tel:7025001955"
+                  className="mb-2 block text-sm text-primary hover:underline"
+                >
+                  (702) 500-1955
+                </a>
               </div>
             </div>
           </div>

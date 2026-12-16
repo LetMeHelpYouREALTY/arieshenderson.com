@@ -57,14 +57,14 @@ const AboutCredentials = () => {
 
             <div className="mb-8">
               <h3 className="mb-2 text-xl font-bold text-black dark:text-white">
-                Visit Our Office
+                Our Brokerage
               </h3>
               <p className="text-base font-medium text-body-color">
                 Berkshire Hathaway HomeServices Nevada Properties
                 <br />
                 New Construction Homes Division — Dr. Jan Duffy
                 <br />
-                9406 Del Webb Boulevard, Las Vegas, NV 89134
+                Nevada License S.0197614.LLC
               </p>
               <p className="mt-2 text-base font-medium text-body-color">
                 Open daily, 9:00 AM – 6:00 PM
@@ -78,37 +78,6 @@ const AboutCredentials = () => {
               >
                 Call (702) 500-1955
               </a>
-              <a
-                href="https://maps.google.com/?q=9406+Del+Webb+Boulevard+Las+Vegas+NV+89134"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block rounded-xs border border-primary px-6 py-3 text-base font-semibold text-primary duration-300 ease-in-out hover:bg-primary/10"
-              >
-                Get Directions
-              </a>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Dr.+Jan+Duffy+Berkshire+Hathaway+HomeServices+9406+Del+Webb+Boulevard+Las+Vegas+NV+89134"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block rounded-xs border border-primary px-6 py-3 text-base font-semibold text-primary duration-300 ease-in-out hover:bg-primary/10"
-              >
-                View Google Reviews
-              </a>
-            </div>
-          </div>
-
-          <div className="mt-12 w-full px-4 lg:mt-0 lg:w-1/2">
-            <div className="h-full min-h-[400px] overflow-hidden rounded-lg border border-gray-200 shadow-sm dark:border-gray-700">
-              <iframe
-                src="https://www.google.com/maps?q=9406+Del+Webb+Boulevard,+Las+Vegas,+NV+89134&output=embed"
-                title="Map to Dr. Jan Duffy's office at 9406 Del Webb Boulevard, Las Vegas, NV 89134"
-                width="100%"
-                height="100%"
-                style={{ border: 0, minHeight: "400px" }}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-              />
             </div>
           </div>
         </div>

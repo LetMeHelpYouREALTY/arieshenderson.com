@@ -96,9 +96,9 @@ export default function TermsPage() {
               <p className="mb-4 text-body-color dark:text-body-color-dark">
                 <strong>GetReal Buyer Agents</strong>
                 <br />
-                9406 Del Webb Boulevard
+                Berkshire Hathaway HomeServices Nevada Properties
                 <br />
-                Las Vegas, NV 89134
+                Nevada License S.0197614.LLC
                 <br />
                 Phone:{" "}
                 <a
